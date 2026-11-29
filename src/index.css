@@ -1,0 +1,122 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f5f0e6;
+  --bg-soft: #ece4d5;
+  --surface: #fffdf8;
+  --border: #e2d8c4;
+  --text: #2b2621;
+  --muted: #6d6459;
+  --accent: #8a6d3b;
+  --accent-soft: #b9985c;
+  --shadow: 20px 30px 60px -30px rgb(74 58 33 / 0.35);
+}
+
+.dark {
+  --bg: #131110;
+  --bg-soft: #1a1715;
+  --surface: #1d1917;
+  --border: #2f2823;
+  --text: #ece5d8;
+  --muted: #a29786;
+  --accent: #cbab6d;
+  --accent-soft: #d9c08a;
+  --shadow: 20px 30px 60px -30px rgb(0 0 0 / 0.6);
+}
+
+@theme inline {
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --color-bg: var(--bg);
+  --color-bg-soft: var(--bg-soft);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 30%, transparent);
+}
+
+/* Defter sayfası: şiirin üzerine yazıldığı kağıt görünümü */
+.poem-sheet {
+  position: relative;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  box-shadow: var(--shadow);
+  padding: 2.75rem 2.5rem 3rem 3.25rem;
+}
+
+/* Kenar boşluğu çizgisi (defterin sol marj çizgisi) */
+.poem-sheet::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 2.25rem;
+  width: 1px;
+  background-color: color-mix(in srgb, var(--accent) 40%, transparent);
+}
+
+/* Çizgili metin: satır yüksekliği kadar aralıklı yatay çizgiler */
+.poem-ruled {
+  --rule-h: 2.85rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 3.6vw, 1.45rem);
+  line-height: var(--rule-h);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(var(--rule-h) - 1px),
+    color-mix(in srgb, var(--accent) 20%, transparent) calc(var(--rule-h) - 1px),
+    color-mix(in srgb, var(--accent) 20%, transparent) var(--rule-h)
+  );
+  background-origin: content-box;
+  background-clip: content-box;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-rise {
+  animation: rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-rise {
+    animation: none;
+  }
+}
