@@ -14,6 +14,47 @@
 
 export const poems = [
   {
+    slug: "hic-sevmedim-sensiz-gunleri",
+    title: "Hiç Sevmedim Sensiz Günleri",
+    date: "2026-12-14",
+    content: `Hiç sevmedim sensiz günleri
+Öyle ya da böyle sebeplerden,
+Senden uzak kalmayı,
+Senden uzak dakikaları.
+
+Yağmursuz kalmış toprak gibi.
+Güneşsiz ve susuz kalmış bir çiçek,
+Nefessiz kalmış insanlar gibi.
+Özledim seni.
+
+İstemem sensiz günleri,
+Nefessiz kalmak istemem.
+Işıksız, sessiz kalmak,
+Sensiz kalmak istemem.`,
+  },
+  {
+    slug: "huznumle-sevdim-seni",
+    title: "Hüznümle Sevdim Seni",
+    date: "2026-12-14",
+    content: `Hüznümle sevdim seni
+Sevincim ve neşemle de en fazla
+Aldığım her nefeste
+Göğün mavisinde
+Dağların yeşilinde sevdim
+
+Tertemiz berrak bir su gibi
+En güzel kokular gibi sevdim
+Aldanmadan dünyanın yalanına
+Kanmadan sahte güzel duygulara
+Saf ve en temiz halimle sevmek istiyorum
+
+Yanında seneler koca bir ömür geçirmek istiyorum
+Anlayacağımız anlaşılacağımız bir ömür
+Temiz kalbinin bende olduğu
+Kalbimin sende olduğu bir ömür
+Senli, benli, hayırlı bir ömür`,
+  },
+  {
     slug: "gunesten-parlak",
     title: "Güneşten Parlak",
     date: "2026-07-15",
