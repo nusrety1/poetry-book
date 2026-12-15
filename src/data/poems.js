@@ -14,6 +14,67 @@
 
 export const poems = [
   {
+    slug: "sensiz-her-gune-bir-gul",
+    title: "Sensiz Her Güne Bir Gül",
+    date: "2026-12-14",
+    content: `Sensiz her güne bir gül,
+Sensiz her güle bir hasret adadım.
+Gözüme gözlerini
+Kalbime Adını Mıhladım.`,
+  },
+  {
+    slug: "mahzun",
+    title: "Mahzun",
+    date: "2026-12-14",
+    content: `Mahzun,
+Mağrur,
+Ve yenik.
+
+Sensiz,
+Sessiz,
+Nefessiz.`,
+  },
+  {
+    slug: "vakitler-yine-sabah",
+    title: "Vakitler Yine Sabah",
+    date: "2026-12-15",
+    content: `Vakitler yine sabah ve yine akşam oldu.
+Rengi olmayan bir gül gibi senli olmayan bir gün,
+Kuyruğu olmayan balık ve kanatları olmayan kuş gibi.
+Duamla sevdim seni, niyetimle sevdim.`,
+  },
+  {
+    slug: "ozledim-daglar-kadar",
+    title: "Özledim Dağlar Kadar",
+    date: "2026-12-15",
+    content: `Özledim dağlar kadar,
+Denizler kadar özledim.
+Sensiz her saniyemde,
+Sessizliğimle özledim.`,
+  },
+  {
+    slug: "sensiz-her-gune-bir-gul-2",
+    title: "Sensiz Her Güne Bir Gül",
+    date: "2026-12-15",
+    content: `Sensiz her güne bir gül
+Sensiz her güle bir hasret adadım
+Gözüme gözlerini
+Kalbime adını mıhladım`,
+  },
+  {
+    slug: "daglardan-deniz-yukselir",
+    title: "Dağlardan Deniz Yükselir",
+    date: "2026-12-14",
+    content: `Dağlardan deniz yükselir,
+Gökte ay güneş gibi parlar,
+Güneş zaten sensin sevdiğim.
+
+Koca Çınarların toprağa sarılan kökleri,
+Annesine sarılan bir yavru gibi
+Ayrılmamak üzere yaşayan her ne varsa
+O gibi sevdim seni, o gibi muhtacım sana`,
+  },
+  {
     slug: "hic-sevmedim-sensiz-gunleri",
     title: "Hiç Sevmedim Sensiz Günleri",
     date: "2026-12-14",
