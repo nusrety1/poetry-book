@@ -14,6 +14,22 @@
 
 export const poems = [
   {
+    slug: "daha-guzel-gunler-icin",
+    title: "Daha Güzel Günler İçin",
+    date: "2026-12-15",
+    content: `Anladım, gönlün yorgun soğuk memleketlerde;
+Ellerin, ayakların, hatta belki kalbin üşüyor.
+Sıcacık, temiz bir yuvada,
+Yüreğim seni ısıtmak istiyor.
+Yanında olmak, iyi gelmek belki sana;
+Buz olmak ağrıyan yanına,
+Ve köz olmak belki de ateşinin harında.
+Gelişmek ve hayra değişmek istiyorum,
+Daha güzel günler için mutlulukla değişmek,
+Her gün daha da, biraz daha sevmek,
+Her an biraz daha, daha da kıyamamak...`,
+  },
+  {
     slug: "sensiz-her-gune-bir-gul",
     title: "Sensiz Her Güne Bir Gül",
     date: "2026-12-14",
